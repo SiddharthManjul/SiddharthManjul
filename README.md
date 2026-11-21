@@ -5,9 +5,9 @@
  
 Founder @ Norvyx Capital & Norvyx Proposals &nbsp;·&nbsp; Co-Founder & CTO @ Shroud Network
  
-[![X](https://img.shields.io/badge/@brooklyndotos-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/brooklyndotos)
+[![X](https://img.shields.io/badge/@siddharthmanjul-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/siddharthmanjul)
 [![Shroud Network](https://img.shields.io/badge/@shroudnetwork-1DA1F2?style=for-the-badge&logo=x&logoColor=white)](https://x.com/shroudnetwork)
-[![Location](https://img.shields.io/badge/Bangalore,_IN-FF6B35?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
+[![Location](https://img.shields.io/badge/New-Delhi,_IN-FF6B35?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
 
 </div>
  
