@@ -55,7 +55,7 @@ Design, engineering, marketing, finance, legal, operations and the C-suite each 
 
 Kits for Sales, Support, Marketing, Engineering and Operations. 60 workflows for n8n, Make and Zapier, tool-using agents with eval suites and approval steps, and 50 components plus 50 blocks for shadcn and Tailwind. Installs through a CLI, an MCP server for AI coding tools or a shadcn registry.
 
-`creator` &nbsp; [**ailibrary.si →**](https://www.ailibrary.si/)
+`Creator` &nbsp; [**ailibrary.si →**](https://www.ailibrary.si/)
 
 </td>
 </tr>
@@ -67,7 +67,7 @@ Kits for Sales, Support, Marketing, Engineering and Operations. 60 workflows for
 
 Product design, UI and engineering for teams that need to ship. We doom the bottlenecks.
 
-`creator` &nbsp; [**thedoomstudio.com →**](https://thedoomstudio.com)
+`Creator` &nbsp; [**thedoomstudio.com →**](https://thedoomstudio.com)
 
 </td>
 <td width="50%" valign="top">
@@ -149,7 +149,7 @@ Routes founders to the grants, accelerators and investors that actually fit, anc
 
 AI-powered search over encrypted, permanently available data on Sui, Walrus and SEAL.
 
-`Solo Builder` &nbsp; [**Site →**](https://storarc.vercel.app) &nbsp; [**Repo →**](https://github.com/SiddharthManjul/Storarc)
+`Builder` &nbsp; [**Site →**](https://storarc.vercel.app) &nbsp; [**Repo →**](https://github.com/SiddharthManjul/Storarc)
 
 </td>
 </tr>
