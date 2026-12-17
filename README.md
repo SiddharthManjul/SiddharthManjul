@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:4c1d95&height=170&section=header&text=Siddharth%20Manjul&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=I%20build%20AI-native%20products%20end%20to%20end&descAlignY=60&descSize=16" width="100%" alt="Siddharth Manjul" />
+<img src="./assets/banner.svg" width="100%" alt="Siddharth Manjul. Agent runtimes, ZK proofs and the interfaces on top." />
 
 <a href="https://github.com/SiddharthManjul">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1200&color=8B5CF6&center=true&vCenter=true&width=660&lines=Agent+runtimes+and+company+brains+in+Rust;ZK+proofs+that+verify+on+EVM+and+Solana;Interfaces+I+design+and+build+myself;22%2B+hackathons+hosted+%C2%B7+1200%2B+developers+onboarded" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1200&color=orange&center=true&vCenter=true&width=660&lines=Agent+runtimes+and+company+brains+in+Rust;ZK+proofs+that+verify+on+EVM+and+Solana;Interfaces+I+design+and+build+myself;22%2B+hackathons+hosted+%C2%B7+1200%2B+developers+onboarded" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -330,6 +330,6 @@ In total: 22+ hackathons hosted, 20+ of them Monad Blitz events, 1200+ developer
 
 **Building something with agents, dev tools or cryptography?** Reach me by [email](mailto:manjulsiddharth09@gmail.com) or on [X](https://x.com/siddharthmanjul).
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c1d95,100:0f172a&height=100&section=footer" width="100%" alt="" />
+<img src="./assets/footer.svg" width="100%" alt="" />
 
 </div>
