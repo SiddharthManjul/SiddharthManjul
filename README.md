@@ -55,7 +55,7 @@ Design, engineering, marketing, finance, legal, operations and the C-suite each 
 
 Kits for Sales, Support, Marketing, Engineering and Operations. 60 workflows for n8n, Make and Zapier, tool-using agents with eval suites and approval steps, and 50 components plus 50 blocks for shadcn and Tailwind. Installs through a CLI, an MCP server for AI coding tools or a shadcn registry.
 
-`Founder` &nbsp; [**ailibrary.si →**](https://www.ailibrary.si/)
+`creator` &nbsp; [**ailibrary.si →**](https://www.ailibrary.si/)
 
 </td>
 </tr>
@@ -67,7 +67,7 @@ Kits for Sales, Support, Marketing, Engineering and Operations. 60 workflows for
 
 Product design, UI and engineering for teams that need to ship. We doom the bottlenecks.
 
-`Founder` &nbsp; [**thedoomstudio.com →**](https://thedoomstudio.com)
+`creator` &nbsp; [**thedoomstudio.com →**](https://thedoomstudio.com)
 
 </td>
 <td width="50%" valign="top">
@@ -117,7 +117,7 @@ More on [Medium](https://medium.com/@manjulsiddharth09) and [X](https://x.com/si
 
 ZK privacy protocol on Avalanche with Groth16-verified shielded deposits, transfers and withdrawals. Top 60 of 1,100 in Avalanche Build Games 2026 and a $5,000 grant.
 
-`Co-Founder & CTO` &nbsp; [**Site →**](https://shroudnetwork.xyz) &nbsp; [**Repo →**](https://github.com/SiddharthManjul/shroud-network)
+`Builder` &nbsp; [**Site →**](https://shroudnetwork.xyz) &nbsp; [**Repo →**](https://github.com/SiddharthManjul/shroud-network)
 
 </td>
 <td width="50%" valign="top">
@@ -139,7 +139,7 @@ PLONK-KZG over BN254 with Grumpkin and Poseidon2. One proof verified bytewise-id
 
 Routes founders to the grants, accelerators and investors that actually fit, anchored by Saturn, a learned ranker built on rules, embeddings and behavioral signals.
 
-`Founder`
+`Builder`
 
 </td>
 <td width="50%" valign="top">
